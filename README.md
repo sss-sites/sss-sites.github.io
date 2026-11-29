@@ -6,6 +6,8 @@ SevenStarSide (SSS) のサイト群トップページです。
 
 - **SSS Minecraft Sound Packager** — https://sss-sites.github.io/msp/
   Minecraftのリソースパックを作成・編集できるブラウザツールです。
+- **サクサク人狼** — https://skj.sss-sites.workers.dev/
+  GMなしで遊べる、超軽量の人狼ゲーム補助ツールです。321役職、3方式で遊べます。
 
 ## 運営
 

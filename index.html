@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SSS トップ | SevenStarSide</title>
-  <meta name="description" content="SevenStarSide (SSS) のサイト群トップページ。MinecraftサウンドパックツールなどのWebツールをまとめています。">
+  <meta name="description" content="SevenStarSide (SSS) のサイト群トップページ。Minecraftサウンドパックツールやサクサク人狼などのWebツールをまとめています。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
@@ -66,6 +66,44 @@
       }
     }
     .sss-btn-primary:active:not(:disabled) {
+      transform: scale(0.96);
+    }
+    .sss-btn-red {
+      background-color: #dc2626;
+      color: #ffffff;
+      border-radius: 0.5rem;
+      font-weight: bold;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.15s ease-out, transform 0.15s ease-out;
+    }
+    @media (hover: hover) {
+      .sss-btn-red:hover:not(:disabled) {
+        background-color: #b91c1c;
+      }
+    }
+    .sss-btn-red:active:not(:disabled) {
+      transform: scale(0.96);
+    }
+    .sss-btn-green {
+      background-color: #16a34a;
+      color: #ffffff;
+      border-radius: 0.5rem;
+      font-weight: bold;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.15s ease-out, transform 0.15s ease-out;
+    }
+    @media (hover: hover) {
+      .sss-btn-green:hover:not(:disabled) {
+        background-color: #15803d;
+      }
+    }
+    .sss-btn-green:active:not(:disabled) {
       transform: scale(0.96);
     }
     .sss-btn-secondary {
@@ -137,7 +175,7 @@
       </h2>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <article class="sss-card p-5 sm:p-6 space-y-3 md:col-span-2">
+        <article class="sss-card p-5 space-y-3 border-t-4 border-green-600">
           <div class="flex items-start justify-between gap-2">
             <h3 class="text-lg font-bold text-white leading-tight">SSS Minecraft Sound Packager</h3>
             <span class="shrink-0 bg-emerald-950/80 text-emerald-400 border border-emerald-700/60 px-2 py-0.5 text-[10px] rounded font-bold">公開中</span>
@@ -146,8 +184,21 @@
             Minecraftのリソースパックを作成・編集できるブラウザツールです。既存のパックZIPを読み込んで再編集でき、MP3 / WAVを自動でOGGへ高速変換して一括追加できます。
           </p>
           <div class="flex flex-wrap gap-2 pt-1">
-            <a href="https://sss-sites.github.io/msp/" target="_blank" rel="noopener noreferrer" class="sss-btn-primary py-2.5 px-4 text-sm shadow">サイトを開く</a>
+            <a href="https://sss-sites.github.io/msp/" target="_blank" rel="noopener noreferrer" class="sss-btn-green py-2.5 px-4 text-sm shadow">サイトを開く</a>
             <a href="https://github.com/sss-sites/msp" target="_blank" rel="noopener noreferrer" class="sss-btn-secondary py-2.5 px-4 text-sm font-bold text-slate-200 border border-slate-600 rounded-lg hover:text-indigo-400 hover:border-indigo-500">GitHubを見る</a>
+          </div>
+        </article>
+
+        <article class="sss-card p-5 space-y-3 border-t-4 border-red-600">
+          <div class="flex items-start justify-between gap-2">
+            <h3 class="text-base font-bold text-white leading-tight">サクサク人狼</h3>
+            <span class="shrink-0 bg-emerald-950/80 text-emerald-400 border border-emerald-700/60 px-2 py-0.5 text-[10px] rounded font-bold">公開中</span>
+          </div>
+          <p class="text-base text-slate-300 leading-relaxed">
+            GMなしで遊べる、超軽量の人狼ゲーム補助ツールです。配役から夜の行動、処刑、勝敗判定までアプリが進行します。ブラウザで開くだけで、インストールやアカウント登録は不要で無料です。321役職を収録し、1台モード・近距離・遠距離の3方式で遊べます。2回目以降はオフラインでも表示できる軽さです。
+          </p>
+          <div class="flex flex-wrap gap-2 pt-1">
+            <a href="https://skj.sss-sites.workers.dev/" target="_blank" rel="noopener noreferrer" class="sss-btn-red py-2.5 px-4 text-sm shadow">サイトを開く</a>
           </div>
         </article>
       </div>
@@ -173,6 +224,9 @@
           </li>
           <li>
             <a href="https://sss-sites.github.io/msp/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 underline underline-offset-4">SSS Minecraft Sound Packager</a>
+          </li>
+          <li>
+            <a href="https://skj.sss-sites.workers.dev/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 underline underline-offset-4">サクサク人狼</a>
           </li>
         </ul>
       </div>
