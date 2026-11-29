@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SSS トップ | SevenStarSide</title>
+  <meta name="description" content="SevenStarSide (SSS) のサイト群トップページ。MinecraftサウンドパックツールなどのWebツールと、プライバシーポリシー・利用規約へのリンクをまとめています。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: 'BIZ UDPGothic', sans-serif;
+      background-color: #0f172a;
+      color: #f8fafc;
+    }
+    .sss-card {
+      background-color: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 0.75rem;
+      box-shadow: 0 4px 15px -1px rgba(0, 0, 0, 0.3);
+    }
+    .sss-input {
+      background-color: #0f172a;
+      border: 1px solid #475569;
+      color: #f8fafc;
+      border-radius: 0.5rem;
+      transition: border-color 0.15s ease;
+    }
+    .sss-input:focus {
+      border-color: #6366f1;
+      outline: none;
+    }
+    .sss-btn-primary {
+      background-color: #4f46e5;
+      color: #ffffff;
+      border-radius: 0.5rem;
+      font-weight: bold;
+      transition: background-color 0.15s ease, transform 0.05s ease;
+    }
+    .sss-btn-primary:hover:not(:disabled) {
+      background-color: #4338ca;
+    }
+    .sss-btn-primary:active:not(:disabled) {
+      transform: scale(0.98);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased">
+
+  <header class="bg-[#0b1120]/90 backdrop-blur border-b border-slate-800 sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <span class="bg-indigo-950/80 text-indigo-400 border border-indigo-700/60 px-2.5 py-1 text-xs tracking-wider rounded font-bold">
+          SSS
+        </span>
+        <div class="flex items-baseline gap-2">
+          <h1 class="text-base sm:text-lg font-bold tracking-tight text-white flex items-center gap-2">
+            <span>⭐</span> SSS トップ
+          </h1>
+          <span class="hidden sm:inline text-xs text-slate-400">| SevenStarSideのサイト一覧</span>
+        </div>
+      </div>
+      <a href="https://github.com/sss-sites" target="_blank" rel="noopener noreferrer" class="text-xs text-slate-300 hover:text-indigo-400 underline underline-offset-4 transition">GitHub</a>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-5xl w-full mx-auto p-4 sm:p-6 space-y-6">
+
+    <section class="sss-card p-5 sm:p-6 space-y-3">
+      <h2 class="text-lg font-bold text-slate-100">SevenStarSide (SSS) のサイト群へようこそ</h2>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        SevenStarSideが公開しているWebツールやサイトをまとめたトップページです。
+        ツールは原則としてブラウザ上でのみ処理し、読み込んだファイルがサーバーへ自動送信されることはありません。
+      </p>
+      <p class="text-xs text-slate-400">公開中のサイトは下の一覧から開けます。利用にあたっては、フッターのプライバシーポリシー・利用規約もご確認ください。</p>
+    </section>
+
+    <section class="space-y-4">
+      <h2 class="text-base font-bold text-slate-100 flex items-center gap-2 border-b border-slate-700 pb-3">
+        <span>🌐</span> サイト一覧
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <article class="sss-card p-5 space-y-3">
+          <div class="flex items-start justify-between gap-2">
+            <h3 class="text-base font-bold text-white">SSS Minecraft Sound Packager</h3>
+            <span class="shrink-0 bg-emerald-950/80 text-emerald-400 border border-emerald-700/60 px-2 py-0.5 text-[10px] rounded font-bold">公開中</span>
+          </div>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Minecraftのリソースパックを作成・編集できるブラウザツールです。既存のパックZIPを読み込んで再編集でき、MP3 / WAVを自動でOGGへ高速変換して一括追加できます。pack_format: 15、Minecraft 1.20〜1.20.1向けです。
+          </p>
+          <div class="flex flex-wrap gap-2 pt-1">
+            <a href="https://sss-sites.github.io/msp/" target="_blank" rel="noopener noreferrer" class="sss-btn-primary py-2 px-4 text-xs shadow">サイトを開く</a>
+            <a href="https://github.com/sss-sites/msp" target="_blank" rel="noopener noreferrer" class="py-2 px-4 text-xs font-bold text-slate-200 border border-slate-600 rounded-lg hover:text-indigo-400 hover:border-indigo-500 transition">GitHubを見る</a>
+          </div>
+        </article>
+
+        <article class="sss-card p-5 space-y-3">
+          <div class="flex items-start justify-between gap-2">
+            <h3 class="text-base font-bold text-white">プライバシーポリシー・利用規約</h3>
+            <span class="shrink-0 bg-emerald-950/80 text-emerald-400 border border-emerald-700/60 px-2 py-0.5 text-[10px] rounded font-bold">公開中</span>
+          </div>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            SevenStarSideが提供するすべてのWebサイト・Webツール共通のプライバシーポリシーと利用規約です。ファイルの処理方法、Cookie・アクセス解析、AIの活用、改変・再公開の禁止、免責事項などを定めています。制定日：2026年9月20日。
+          </p>
+          <div class="flex flex-wrap gap-2 pt-1">
+            <a href="https://sss-sites.github.io/privacy-policy/" target="_blank" rel="noopener noreferrer" class="sss-btn-primary py-2 px-4 text-xs shadow">サイトを開く</a>
+            <a href="https://github.com/sss-sites/privacy-policy" target="_blank" rel="noopener noreferrer" class="py-2 px-4 text-xs font-bold text-slate-200 border border-slate-600 rounded-lg hover:text-indigo-400 hover:border-indigo-500 transition">GitHubを見る</a>
+          </div>
+        </article>
+
+        <article class="sss-card p-5 space-y-3 opacity-90">
+          <div class="flex items-start justify-between gap-2">
+            <h3 class="text-base font-bold text-white">SSS ブログ</h3>
+            <span class="shrink-0 bg-amber-950/80 text-amber-400 border border-amber-700/60 px-2 py-0.5 text-[10px] rounded font-bold">準備中</span>
+          </div>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            SevenStarSideのブログです。記事一覧・記事詳細・Aboutなどのページを準備しています。公開準備ができたら、ここから開けるようにします。
+          </p>
+          <p class="text-xs text-slate-400">現在は非公開リポジトリで準備中のため、公開リンクはありません。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="sss-card p-5 sm:p-6 space-y-4">
+      <h2 class="text-base font-bold text-slate-100 flex items-center gap-2 border-b border-slate-700 pb-3">
+        <span>👤</span> 私について
+      </h2>
+      <div class="space-y-2">
+        <p class="text-sm text-slate-200"><span class="font-bold text-white">SevenStarSide (SSS)</span> — GitHub: sss-sites</p>
+        <p class="text-sm text-slate-300 leading-relaxed">
+          ブラウザで使えるWeb便利ツールや、Minecraft関連のツールなどを公開しています。
+          サイトの設計やコードの開発には、GeminiやClaudeなどの生成AIも活用しています。
+        </p>
+      </div>
+      <div>
+        <h3 class="text-xs font-bold text-slate-300 mb-2">リンク集</h3>
+        <ul class="space-y-2 text-sm">
+          <li>
+            <a href="https://github.com/sss-sites" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 underline underline-offset-4">GitHubプロフィール — github.com/sss-sites</a>
+          </li>
+          <li>
+            <a href="https://sss-sites.github.io/msp/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 underline underline-offset-4">SSS Minecraft Sound Packager</a>
+          </li>
+          <li>
+            <a href="https://sss-sites.github.io/privacy-policy/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 underline underline-offset-4">プライバシーポリシー・利用規約</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-[#0b1120] border-t border-slate-800 py-6 px-4 text-xs text-slate-400 mt-auto">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2.5">
+        <span class="bg-indigo-950/80 text-indigo-400 border border-indigo-700/60 px-2 py-0.5 text-[10px] rounded font-bold">
+          SSS
+        </span>
+        <span>© 2026 SevenStarSide (SSS). All Rights Reserved.</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="https://sss-sites.github.io/privacy-policy/" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-indigo-400 underline underline-offset-4 transition">
+          プライバシーポリシー・利用規約 (Privacy Policy)
+        </a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
