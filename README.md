@@ -17,3 +17,8 @@ SevenStarSide (SSS) — https://github.com/sss-sites
 
 - X — https://x.com/seven_star_side
 - YouTube — https://www.youtube.com/channel/UCx3BwrgLFq-BjhUtruWlXaQ
+
+## お問い合わせ
+
+- メール — seven.starside.contact@gmail.com
+- 意見フォーム — https://docs.google.com/forms/d/1kSe1VMVXa2qDBFa4sQXBeOmEhp8Y907xi4AFWrar0Pg/viewform
