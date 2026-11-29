@@ -12,3 +12,8 @@ SevenStarSide (SSS) のサイト群トップページです。
 ## 運営
 
 SevenStarSide (SSS) — https://github.com/sss-sites
+
+## SNS
+
+- X — https://x.com/seven_star_side
+- YouTube — https://www.youtube.com/channel/UCx3BwrgLFq-BjhUtruWlXaQ
